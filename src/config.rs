@@ -113,8 +113,8 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-pub const RENDEZVOUS_SERVERS: &[&str] = &["remote.777527.xyz"];
-pub const RS_PUB_KEY: &str = "Ajg1ukordqRl5pQulKSreP7g77Oo7kfGfMxKmTNuahc=";
+pub const RENDEZVOUS_SERVERS: &[&str] = &["cloud.777527.xyz"];
+pub const RS_PUB_KEY: &str = "b0v3DNwB2mYi8uxHDhvLXa4R00Z2NcWTRb34jTJgqf0=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;

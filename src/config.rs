@@ -114,7 +114,7 @@ const CHARS: &[char] = &[
 ];
 
 pub const RENDEZVOUS_SERVERS: &[&str] = &["cloud.777527.xyz"];
-pub const RS_PUB_KEY: &str = "b0v3DNwB2mYi8uxHDhvLXa4R00Z2NcWTRb34jTJgqf0=";
+pub const RS_PUB_KEY: &str = "KllPETugIXUgugyAM2XghYXFurQIa8AYB1NsLSW6WRo=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
